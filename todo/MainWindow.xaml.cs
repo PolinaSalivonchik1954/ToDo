@@ -27,6 +27,7 @@ namespace todo
         public string connstring = "server=localhost;uid=root;pwd=root;database=todo";
         public MySqlConnection conn = new();
         private int userId;
+        private string userStatus;
 
         private static (string Hash, string Salt) HashPassword(string plainPassword)
         {
@@ -75,40 +76,40 @@ namespace todo
                 return;
             }
 
-            string sql = "SELECT Id, username, passHash, passSalt FROM `todo`.`users` WHERE username = @username;";
+            string sql = "SELECT Id, username, passHash, passSalt, status FROM `todo`.`users` WHERE username = @username;";
 
             using var command = new MySqlCommand(sql, conn);
             command.Parameters.AddWithValue("@username", login.Text);
 
             using var reader = command.ExecuteReader();
 
-            if (reader.Read())
-            {
-                userId = reader.GetInt32("Id");
-                string savedHash = reader.GetString("passHash");
-                string savedSalt = reader.GetString("passSalt");
-
-                // Проверяем пароль через ваш метод
-                if (VerifyPassword(password.Text, savedHash, savedSalt))
-                {                    
-
-                    MessageBox.Show("Вы успешно авторизовались.");
-
-
-                    todoWindow todo = new todoWindow(userId);
-                    todo.Show();
-                    Application.Current.MainWindow = todo; // делаем новое окно главным
-                    this.Close();
-                }
-                else
-                {
-                    MessageBox.Show("Неверный логин или пароль.");
-                }
-            }
-            else
+            if (!reader.Read())
             {
                 MessageBox.Show("Неверный логин или пароль.");
+                return;
             }
+
+            userId = reader.GetInt32("Id");
+            string savedHash = reader.GetString("passHash");
+            string savedSalt = reader.GetString("passSalt");
+            userStatus = reader.GetString("status");
+
+            if (!VerifyPassword(password.Text, savedHash, savedSalt))
+            {
+                MessageBox.Show("Неверный логин или пароль.");
+                return;
+            }
+
+            MessageBox.Show("Вы успешно авторизовались.");
+
+            // Закрываем reader до открытия нового окна
+            reader.Close();
+
+            // Всегда открываем todoWindow, передаём статус
+            var todo = new todoWindow(userId, userStatus);
+            todo.Show();
+            Application.Current.MainWindow = todo;
+            this.Close();
         }
 
         private void conectopen()

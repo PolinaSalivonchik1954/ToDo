@@ -93,3 +93,5 @@ C:\Users\User_\Documents\GitHub\ToDo\todo\obj\Debug\net8.0-windows\RedactorWin.g
 C:\Users\User_\Documents\GitHub\ToDo\todo\obj\Debug\net8.0-windows\todoWindow.g.cs
 C:\Users\User_\Documents\GitHub\ToDo\todo\obj\Debug\net8.0-windows\RedactorWin.baml
 C:\Users\User_\Documents\GitHub\ToDo\todo\obj\Debug\net8.0-windows\todoWindow.baml
+C:\Users\User_\Documents\GitHub\ToDo\todo\obj\Debug\net8.0-windows\adminPanel.g.cs
+C:\Users\User_\Documents\GitHub\ToDo\todo\obj\Debug\net8.0-windows\adminPanel.baml

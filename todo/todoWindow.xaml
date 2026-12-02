@@ -13,7 +13,7 @@
                 <GradientStop Color="#FFF37D7D" Offset="1"/>
             </LinearGradientBrush>
         </Grid.Background>
-        <Button Content="Добавить заметку" HorizontalAlignment="Left" Margin="82,359,0,0" VerticalAlignment="Top" Height="25" Width="121" Click="Button_Click" Background="#FFF6EBEB">
+        <Button Content="Добавить заметку" HorizontalAlignment="Left" Margin="53,359,0,0" VerticalAlignment="Top" Height="25" Width="121" Click="Button_Click" Background="#FFF6EBEB">
             <UIElement.RenderTransform>
                 <TransformGroup>
                     <ScaleTransform/>
@@ -23,7 +23,7 @@
                 </TransformGroup>
             </UIElement.RenderTransform>
         </Button>
-        <Button Content="Удалить заметку" HorizontalAlignment="Left" Margin="397,359,0,0" VerticalAlignment="Top" Height="25" Width="121" Background="#FFFAF2F2" Click="Button_Click_1">
+        <Button Content="Удалить заметку" HorizontalAlignment="Left" Margin="428,359,0,0" VerticalAlignment="Top" Height="25" Width="121" Background="#FFFAF2F2" Click="Button_Click_1">
             <Button.RenderTransform>
                 <TransformGroup>
                     <ScaleTransform/>
@@ -61,6 +61,16 @@
                 </DataTemplate>
             </ListBox.ItemTemplate>
         </ListBox>
+        <Button x:Name="buttonAdmin" Content="Открыть редактор" x:FieldModifier="public" HorizontalAlignment="Center" Margin="0,359,0,0" VerticalAlignment="Top" Height="25" Width="120"  Background="#FFF6EBEB" Click="buttonAdmin_Click">
+            <Button.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform/>
+                    <RotateTransform/>
+                    <TranslateTransform/>
+                </TransformGroup>
+            </Button.RenderTransform>
+        </Button>
 
 
     </Grid>
