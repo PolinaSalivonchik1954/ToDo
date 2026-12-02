@@ -600,11 +600,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\4 курс\\todo\\todo\\todo.csproj",
+      "projectUniqueName": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\todo.csproj",
       "projectName": "todo",
-      "projectPath": "D:\\4 курс\\todo\\todo\\todo.csproj",
+      "projectPath": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\todo.csproj",
       "packagesPath": "C:\\Users\\User_\\.nuget\\packages\\",
-      "outputPath": "D:\\4 курс\\todo\\todo\\obj\\",
+      "outputPath": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\User_\\AppData\\Roaming\\NuGet\\NuGet.Config",

@@ -77,7 +77,7 @@ namespace todo {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/todo;component/redactorwin.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/todo;V1.0.0.0;component/redactorwin.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\RedactorWin.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

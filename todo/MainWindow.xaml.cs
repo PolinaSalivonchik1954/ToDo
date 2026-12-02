@@ -95,10 +95,7 @@ namespace todo
                     MessageBox.Show("Вы успешно авторизовались.");
 
 
-                    todoWindow todo = new todoWindow(userId);
-                    todo.Show();
-                    Application.Current.MainWindow = todo; // делаем новое окно главным
-                    this.Close();
+                   
                 }
                 else
                 {
