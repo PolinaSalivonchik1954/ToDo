@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "dgSpecHash": "m7R8uconq9Y=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todoWeb\\todoWeb.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\User_\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\8.0.0\\microsoft.aspnetcore.authentication.jwtbearer.8.0.0.nupkg.sha512",
+    "C:\\Users\\User_\\.nuget\\packages\\microsoft.bcl.cryptography\\10.0.2\\microsoft.bcl.cryptography.10.0.2.nupkg.sha512",
+    "C:\\Users\\User_\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.15\\microsoft.extensions.dependencyinjection.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\User_\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.15\\microsoft.extensions.logging.abstractions.10.0.15.nupkg.sha512",
+    "C:\\Users\\User_\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.25.0\\microsoft.identitymodel.abstractions.8.25.0.nupkg.sha512",
+    "C:\\Users\\User_\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.25.0\\microsoft.identitymodel.jsonwebtokens.8.25.0.nupkg.sha512",
+    "C:\\Users\\User_\\.nuget\\packages\\microsoft.identitymodel.logging\\8.25.0\\microsoft.identitymodel.logging.8.25.0.nupkg.sha512",
+    "C:\\Users\\User_\\.nuget\\packages\\microsoft.identitymodel.protocols\\7.0.3\\microsoft.identitymodel.protocols.7.0.3.nupkg.sha512",
+    "C:\\Users\\User_\\.nuget\\packages\\microsoft.identitymodel.protocols.openidconnect\\7.0.3\\microsoft.identitymodel.protocols.openidconnect.7.0.3.nupkg.sha512",
+    "C:\\Users\\User_\\.nuget\\packages\\microsoft.identitymodel.tokens\\8.25.0\\microsoft.identitymodel.tokens.8.25.0.nupkg.sha512",
+    "C:\\Users\\User_\\.nuget\\packages\\mysqlconnector\\3.0.0\\mysqlconnector.3.0.0.nupkg.sha512",
+    "C:\\Users\\User_\\.nuget\\packages\\system.diagnostics.diagnosticsource\\10.0.15\\system.diagnostics.diagnosticsource.10.0.15.nupkg.sha512",
+    "C:\\Users\\User_\\.nuget\\packages\\system.formats.asn1\\10.0.2\\system.formats.asn1.10.0.2.nupkg.sha512",
+    "C:\\Users\\User_\\.nuget\\packages\\system.identitymodel.tokens.jwt\\8.25.0\\system.identitymodel.tokens.jwt.8.25.0.nupkg.sha512"
+  ],
+  "logs": []
+}
