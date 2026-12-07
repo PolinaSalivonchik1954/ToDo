@@ -149,7 +149,7 @@ namespace todo
 
         private void buttonAdmin_Click(object sender, RoutedEventArgs e)
         {
-            adminPanel adminPanel = new adminPanel();
+            adminPanel adminPanel = new adminPanel(userStatus, CurrentUserId);
             adminPanel.Show();
         }
     }
