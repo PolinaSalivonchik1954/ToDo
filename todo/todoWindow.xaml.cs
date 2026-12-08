@@ -24,6 +24,7 @@ namespace todo
     {
         public int CurrentUserId { get; set; }
         public ObservableCollection<Note> Notes { get; set; } = new();
+        public ObservableCollection<UserItem> AvailableUsers { get; set; } = new();
         private string connstring = "server=localhost;uid=root;pwd=root;database=todo";
         private int userId;
         private string userStatus;
@@ -34,28 +35,87 @@ namespace todo
             this.CurrentUserId = userId;
             this.userStatus = status;
 
-           
             buttonAdmin.Visibility =
-                (status == "admin"|| status == "superadmin")
+                (status == "admin" || status == "superadmin")
                     ? Visibility.Visible
                     : Visibility.Collapsed;
 
-          
+            if (status == "admin" || status == "superadmin")
+            {
+                userSelector.Visibility = Visibility.Visible;
+                LoadUserSelector();   // ← заполняем ComboBox
+            }
 
-            LoadNotes();
+            ReloadCurrentView();   // свои заметки при открытии
         }
-        private void LoadNotes()
+        private void LoadUserSelector()
         {
-            Notes.Clear();
+            AvailableUsers.Clear();
+
+
             using var conn = new MySqlConnection(connstring);
             conn.Open();
 
-            // Добавили IsDone в SELECT
-            string sql = "SELECT Id, Title, Content, IsDone FROM notes WHERE UserId = @userId ORDER BY Id DESC";
+            string sql;
+            if (userStatus == "superadmin")
+            {
+                // суперадмин видит всех
+                sql = "SELECT ID, username, status FROM users ORDER BY ID";
+            }
+            else // admin
+            {
+                // обычный админ — только юзеров
+                sql = "SELECT ID, username, status FROM users WHERE status = 'user' ORDER BY ID";
+            }
+            AvailableUsers.Add(new UserItem
+            {
+                Id = CurrentUserId,
+                Username = "— Мои заметки —",
+                Status = ""
+            });
+
             using var cmd = new MySqlCommand(sql, conn);
-            cmd.Parameters.AddWithValue("@userId", CurrentUserId);
             using var reader = cmd.ExecuteReader();
 
+            while (reader.Read())
+            {
+                AvailableUsers.Add(new UserItem
+                {
+                    Id = reader.GetInt32("ID"),
+                    Username = reader.GetString("username"),
+                    Status = reader.GetString("status")
+                });
+            }
+
+            userSelector.ItemsSource = AvailableUsers;
+
+            // Для удобства: у суперадмина добавь пункт «— Мои заметки —» в начало
+            // (опционально, см. шаг 8)
+        }
+        private void ReloadCurrentView()
+        {
+            if (_selectedUserId is int id)
+                LoadNotesForUser(id);
+            else
+                LoadNotes();
+        }
+        private void LoadNotes()
+        {
+            LoadNotesForUser(CurrentUserId);
+        }
+
+        private void LoadNotesForUser(int targetUserId)
+        {
+            Notes.Clear();
+
+            using var conn = new MySqlConnection(connstring);
+            conn.Open();
+
+            string sql = "SELECT Id, Title, Content, IsDone FROM notes WHERE UserId = @userId ORDER BY Id DESC";
+            using var cmd = new MySqlCommand(sql, conn);
+            cmd.Parameters.AddWithValue("@userId", targetUserId);
+
+            using var reader = cmd.ExecuteReader();
             while (reader.Read())
             {
                 Notes.Add(new Note
@@ -63,7 +123,7 @@ namespace todo
                     Id = reader.GetInt32("Id"),
                     Title = reader.GetString("Title"),
                     Content = reader.GetString("Content"),
-                    IsDone = reader.GetBoolean("IsDone") // <-- Читаем новый флаг
+                    IsDone = reader.GetBoolean("IsDone")
                 });
             }
             todoBox.ItemsSource = Notes;
@@ -85,7 +145,7 @@ namespace todo
             editWindow.ShowDialog();
 
             // 3. Обновляем список после закрытия окна
-            LoadNotes();
+            ReloadCurrentView();
         }
 
         private void todoBox_MouseDoubleClick(object sender, MouseButtonEventArgs e)
@@ -98,7 +158,7 @@ namespace todo
                 editWindow.ShowDialog();
 
                 // Обновляем список после закрытия редактора (вдруг заголовок изменили)
-                LoadNotes();
+                ReloadCurrentView();
             }
         }
 
@@ -117,7 +177,7 @@ namespace todo
                     cmd.Parameters.AddWithValue("@userId", CurrentUserId);
                     cmd.ExecuteNonQuery();
 
-                    LoadNotes(); // Обновляем список
+                    ReloadCurrentView(); // Обновляем список
                 }
             }
             else
@@ -151,6 +211,20 @@ namespace todo
         {
             adminPanel adminPanel = new adminPanel(userStatus, CurrentUserId);
             adminPanel.Show();
+        }
+        private int? _selectedUserId = null;
+        private void userSelector_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+            if (userSelector.SelectedItem is UserItem u)
+            {
+                _selectedUserId = u.Id;
+                LoadNotesForUser(u.Id);
+            }
+            else
+            {
+                _selectedUserId = null;
+                ReloadCurrentView();  // вернулись к своим
+            }
         }
     }
 }

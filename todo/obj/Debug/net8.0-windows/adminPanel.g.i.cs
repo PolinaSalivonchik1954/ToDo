@@ -117,7 +117,7 @@ namespace todo {
                 return;
             }
             _contentLoaded = true;
-            System.Uri resourceLocater = new System.Uri("/todo;V1.0.0.0;component/adminpanel.xaml", System.UriKind.Relative);
+            System.Uri resourceLocater = new System.Uri("/todo;component/adminpanel.xaml", System.UriKind.Relative);
             
             #line 1 "..\..\..\adminPanel.xaml"
             System.Windows.Application.LoadComponent(this, resourceLocater);

@@ -71,6 +71,7 @@
                 </TransformGroup>
             </Button.RenderTransform>
         </Button>
+        <ComboBox x:Name="userSelector" HorizontalAlignment="Center" Margin="0,323,0,0" VerticalAlignment="Top" Width="494" Visibility="Collapsed" SelectionChanged="userSelector_SelectionChanged"/>
 
 
     </Grid>

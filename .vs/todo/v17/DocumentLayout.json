@@ -3,6 +3,22 @@
   "WorkspaceRootPath": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A977D763-158B-4DCB-B1C4-AA3D84B4D9D7}|todo\\todo.csproj|c:\\users\\user_\\documents\\github\\todo\\todo\\todowindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A977D763-158B-4DCB-B1C4-AA3D84B4D9D7}|todo\\todo.csproj|solutionrelative:todo\\todowindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A977D763-158B-4DCB-B1C4-AA3D84B4D9D7}|todo\\todo.csproj|c:\\users\\user_\\documents\\github\\todo\\todo\\todowindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A977D763-158B-4DCB-B1C4-AA3D84B4D9D7}|todo\\todo.csproj|solutionrelative:todo\\todowindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A977D763-158B-4DCB-B1C4-AA3D84B4D9D7}|todo\\todo.csproj|c:\\users\\user_\\documents\\github\\todo\\todo\\useritem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A977D763-158B-4DCB-B1C4-AA3D84B4D9D7}|todo\\todo.csproj|solutionrelative:todo\\useritem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A977D763-158B-4DCB-B1C4-AA3D84B4D9D7}|todo\\todo.csproj|c:\\users\\user_\\documents\\github\\todo\\todo\\adminpanel.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A977D763-158B-4DCB-B1C4-AA3D84B4D9D7}|todo\\todo.csproj|solutionrelative:todo\\adminpanel.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A977D763-158B-4DCB-B1C4-AA3D84B4D9D7}|todo\\todo.csproj|c:\\users\\user_\\documents\\github\\todo\\todo\\adminpanel.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A977D763-158B-4DCB-B1C4-AA3D84B4D9D7}|todo\\todo.csproj|solutionrelative:todo\\adminpanel.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -11,20 +27,8 @@
       "RelativeMoniker": "D:0:0:{A977D763-158B-4DCB-B1C4-AA3D84B4D9D7}|todo\\todo.csproj|solutionrelative:todo\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A977D763-158B-4DCB-B1C4-AA3D84B4D9D7}|todo\\todo.csproj|c:\\users\\user_\\documents\\github\\todo\\todo\\adminpanel.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{A977D763-158B-4DCB-B1C4-AA3D84B4D9D7}|todo\\todo.csproj|solutionrelative:todo\\adminpanel.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A977D763-158B-4DCB-B1C4-AA3D84B4D9D7}|todo\\todo.csproj|c:\\users\\user_\\documents\\github\\todo\\todo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A977D763-158B-4DCB-B1C4-AA3D84B4D9D7}|todo\\todo.csproj|solutionrelative:todo\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A977D763-158B-4DCB-B1C4-AA3D84B4D9D7}|todo\\todo.csproj|c:\\users\\user_\\documents\\github\\todo\\todo\\todowindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{A977D763-158B-4DCB-B1C4-AA3D84B4D9D7}|todo\\todo.csproj|solutionrelative:todo\\todowindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A977D763-158B-4DCB-B1C4-AA3D84B4D9D7}|todo\\todo.csproj|c:\\users\\user_\\documents\\github\\todo\\todo\\todowindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A977D763-158B-4DCB-B1C4-AA3D84B4D9D7}|todo\\todo.csproj|solutionrelative:todo\\todowindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A977D763-158B-4DCB-B1C4-AA3D84B4D9D7}|todo\\todo.csproj|c:\\users\\user_\\documents\\github\\todo\\todo\\redactorwin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -54,19 +58,31 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "todo\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\MainWindow.xaml",
-              "RelativeToolTip": "todo\\MainWindow.xaml",
+              "DocumentIndex": 3,
+              "Title": "adminPanel.xaml",
+              "DocumentMoniker": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\adminPanel.xaml",
+              "RelativeDocumentMoniker": "todo\\adminPanel.xaml",
+              "ToolTip": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\adminPanel.xaml",
+              "RelativeToolTip": "todo\\adminPanel.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T10:08:44.965Z",
+              "WhenOpened": "2026-12-02T11:54:31.457Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "todoWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\todoWindow.xaml",
+              "RelativeDocumentMoniker": "todo\\todoWindow.xaml",
+              "ToolTip": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\todoWindow.xaml",
+              "RelativeToolTip": "todo\\todoWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-02T10:16:51.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "adminPanel.xaml.cs",
               "DocumentMoniker": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\adminPanel.xaml.cs",
               "RelativeDocumentMoniker": "todo\\adminPanel.xaml.cs",
@@ -79,44 +95,44 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "adminPanel.xaml",
-              "DocumentMoniker": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\adminPanel.xaml",
-              "RelativeDocumentMoniker": "todo\\adminPanel.xaml",
-              "ToolTip": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\adminPanel.xaml",
-              "RelativeToolTip": "todo\\adminPanel.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T11:54:31.457Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "todoWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\todoWindow.xaml.cs",
               "RelativeDocumentMoniker": "todo\\todoWindow.xaml.cs",
               "ToolTip": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\todoWindow.xaml.cs",
               "RelativeToolTip": "todo\\todoWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJgAAAAeAAAAAAAAAA==",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAOAAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-02T10:17:41.163Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "todoWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\todoWindow.xaml",
-              "RelativeDocumentMoniker": "todo\\todoWindow.xaml",
-              "ToolTip": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\todoWindow.xaml",
-              "RelativeToolTip": "todo\\todoWindow.xaml",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "todo\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\MainWindow.xaml",
+              "RelativeToolTip": "todo\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-12-02T10:16:51.873Z",
+              "WhenOpened": "2026-12-02T10:08:44.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserItem.cs",
+              "DocumentMoniker": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\UserItem.cs",
+              "RelativeDocumentMoniker": "todo\\UserItem.cs",
+              "ToolTip": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\UserItem.cs",
+              "RelativeToolTip": "todo\\UserItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T16:16:57.13Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "todo\\MainWindow.xaml.cs",
@@ -124,12 +140,11 @@
               "RelativeToolTip": "todo\\MainWindow.xaml.cs",
               "ViewState": "AgIAABkAAAAAAAAAAAAQwEIAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T10:08:50.156Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-02T10:08:50.156Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "RedactorWin.xaml",
               "DocumentMoniker": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\RedactorWin.xaml",
               "RelativeDocumentMoniker": "todo\\RedactorWin.xaml",
@@ -140,7 +155,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "RedactorWin.xaml.cs",
               "DocumentMoniker": "C:\\Users\\User_\\Documents\\GitHub\\ToDo\\todo\\RedactorWin.xaml.cs",
               "RelativeDocumentMoniker": "todo\\RedactorWin.xaml.cs",
