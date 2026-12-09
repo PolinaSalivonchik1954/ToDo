@@ -25,15 +25,24 @@ namespace todo
         public int CurrentUserId { get; set; }
         public ObservableCollection<Note> Notes { get; set; } = new();
         private string connstring = "server=localhost;uid=root;pwd=root;database=todo";
-        public todoWindow(int userId)
+        private int userId;
+        private string userStatus;
+        public todoWindow(int userId, string status)
         {
             InitializeComponent();
-            CurrentUserId = userId;
+
+            this.CurrentUserId = userId;
+            this.userStatus = status;
+
+           
+            buttonAdmin.Visibility =
+                (status == "admin"|| status == "superadmin")
+                    ? Visibility.Visible
+                    : Visibility.Collapsed;
+
+          
+
             LoadNotes();
-
-            // Обработка клика по элементу списка (открытие заметки)
-
-
         }
         private void LoadNotes()
         {
@@ -136,6 +145,12 @@ namespace todo
             cmd.Parameters.AddWithValue("@id", note.Id);
             cmd.Parameters.AddWithValue("@userId", CurrentUserId);
             cmd.ExecuteNonQuery();
+        }
+
+        private void buttonAdmin_Click(object sender, RoutedEventArgs e)
+        {
+            adminPanel adminPanel = new adminPanel(userStatus, CurrentUserId);
+            adminPanel.Show();
         }
     }
 }
