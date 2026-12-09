@@ -89,3 +89,7 @@ C:\Users\User_\Documents\GitHub\ToDo\todo\obj\Debug\net8.0-windows\refint\todo.d
 C:\Users\User_\Documents\GitHub\ToDo\todo\obj\Debug\net8.0-windows\todo.pdb
 C:\Users\User_\Documents\GitHub\ToDo\todo\obj\Debug\net8.0-windows\todo.genruntimeconfig.cache
 C:\Users\User_\Documents\GitHub\ToDo\todo\obj\Debug\net8.0-windows\ref\todo.dll
+C:\Users\User_\Documents\GitHub\ToDo\todo\obj\Debug\net8.0-windows\RedactorWin.g.cs
+C:\Users\User_\Documents\GitHub\ToDo\todo\obj\Debug\net8.0-windows\todoWindow.g.cs
+C:\Users\User_\Documents\GitHub\ToDo\todo\obj\Debug\net8.0-windows\RedactorWin.baml
+C:\Users\User_\Documents\GitHub\ToDo\todo\obj\Debug\net8.0-windows\todoWindow.baml
